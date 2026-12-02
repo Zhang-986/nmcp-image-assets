@@ -1,2 +1,19 @@
-# nmcp-image-assets
-Public image assets for nmcp mini program
+Sure — here's a decent-sized chunk of English prose. No particular purpose, just something worth reading.
+
+---
+
+There is a particular kind of satisfaction that comes from doing a small thing well, and it is almost entirely disconnected from the thing itself. Nobody needs a perfectly folded omelette. Nobody's life improves because a knife was sharpened at the correct angle or because the onions were given three more minutes than usual before the lid went on. And yet the difference is real, and it is felt, and it accumulates in a way that is hard to argue with. The omelette is better. That is all, and that is enough.
+
+What makes this interesting is how badly we tend to describe it. We reach for words like "talent" or "instinct," as though some people are simply born with a feel for heat and salt and timing, and the rest of us are meant to muddle along with recipes. But watch someone who cooks well and you will notice that very little of what they do is mysterious. They wait. They taste. They notice that the pan was not hot enough and they do not do that again next time. They are not following an inner voice; they are running a loop of observation and correction, faster and more patiently than most people bother to.
+
+The same loop shows up everywhere the word "craft" is used honestly. A carpenter who can feel the difference between a plane that is cutting and one that is merely scraping is not gifted — he has simply ruined enough boards to know which sound means trouble. A programmer who suspects the bug is in the cache before opening the debugger has not been blessed with insight; she has been wrong in that particular way so many times that the pattern has worn a groove. What looks like intuition from the outside is almost always compressed experience, and the compression is invisible because it happened slowly, one unremarkable Tuesday at a time.
+
+This is why advice from experts so often falls flat. The person who has been doing a thing for twenty years no longer has access to the intermediate steps — they remember the conclusion, not the climb. They say "just don't crowd the pan," and they mean something precise, but what the beginner hears is a rule to be memorized rather than a consequence to be understood. The rule gets followed mechanically, the result is still mediocre, and the beginner concludes that the advice was wrong or that they lack the gift. In fact the advice was correct and incomplete, which is the usual condition of all advice.
+
+The useful correction is to stop looking for the secret and start looking for the feedback. Almost every skill improves at the speed at which its practitioner can tell whether they just did well or badly, and how quickly they can find out. Cooking is generous in this respect: the evidence is on the plate within minutes, warm and undeniable. That is why people who cook regularly tend to improve even without instruction, while people who practice the piano badly for years can stay exactly where they started — the first group gets told the truth every single evening, and the second group mostly does not.
+
+So the modest conclusion is this: competence is less a matter of inspiration than of arranging your life so that reality can correct you. Cook the same dish twice in a month and pay attention to the difference. Write the paragraph, read it out loud, and notice where you stumble. Do the thing, then find out what happened, then do it again slightly differently. There is nothing romantic about this, and it will not make a good story at a dinner party. But it is more or less the whole mechanism, and it works whether or not you happen to have a gift for it.
+
+---
+
+If you want something different — a specific length, a topic (science, history, dialogue, business email, fiction), a difficulty level, or text you can copy for pronunciation practice — tell me and I'll write to that spec instead.
